@@ -74,7 +74,6 @@ python competitive_learning.py
 ## 📚 Conclusion
 Competitive learning is useful for clustering but depends heavily on initialization and parameters.
 
----
 
-## 👨‍💻 Author
-Your Name
+
+
